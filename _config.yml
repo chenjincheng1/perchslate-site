@@ -1,0 +1,7 @@
+title: Perchslate
+description: Perchslate privacy and support information.
+url: "https://chenjincheng1.github.io"
+baseurl: "/perchslate-site"
+markdown: kramdown
+exclude:
+  - README.md
