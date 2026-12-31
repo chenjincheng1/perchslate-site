@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Perchslate 隐私政策
 
-**生效日期：2026-12-17**
+**生效日期：2026-12-31**
 
 本隐私政策适用于 macOS 应用 Perchslate（以下简称“本应用”）。本应用由个人开发者 Jincheng Chen 提供（以下简称“我们”）。
 
@@ -41,9 +41,9 @@ permalink: /privacy/
 
 若你开启 AI 联网搜索，搜索请求由你选择的 AI 服务提供方处理。
 
-### 2.2 WebDAV 备份 / 同步与实时同步
+### 2.2 WebDAV 备份 / 同步
 
-如果你配置 WebDAV 备份/同步或自建的实时同步服务，本应用会把相关文件/数据发送到**你填写的服务器**。该服务器的运营者可能是你或第三方，其数据处理受其自身隐私政策约束。我们不运营这些服务器，也不会收到这些数据。
+如果你配置 WebDAV 备份/同步，本应用会把相关文件/数据发送到**你填写的服务器**。该服务器的运营者可能是你或第三方，其数据处理受其自身隐私政策约束。我们不运营这些服务器，也不会收到这些数据。
 
 ### 2.3 网页面板与外部链接
 
@@ -94,7 +94,7 @@ Email: [3303398283@qq.com](mailto:3303398283@qq.com)
 
 # Perchslate Privacy Policy
 
-**Effective date: December 17, 2026**
+**Effective date: December 31, 2026**
 
 This Privacy Policy applies to the macOS app Perchslate (“the App”), provided by individual developer Jincheng Chen (“we”, “us”).
 
@@ -130,9 +130,9 @@ If you configure an API key and use AI features, your question, the documents/ca
 
 If you enable AI web search, the search request is handled by your selected AI provider.
 
-### 2.2 WebDAV backup/sync and live sync
+### 2.2 WebDAV backup/sync
 
-If you configure WebDAV backup/sync or a self-hosted live-sync server, the App sends the relevant files/data to **the server you specified**. That server may be operated by you or a third party, and its privacy practices apply. We do not operate those servers and do not receive the data.
+If you configure WebDAV backup/sync, the App sends the relevant files/data to **the server you specified**. That server may be operated by you or a third party, and its privacy practices apply. We do not operate those servers and do not receive the data.
 
 ### 2.3 Web cards and external links
 
