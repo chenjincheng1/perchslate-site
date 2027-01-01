@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Perchslate Privacy Policy
 
-**Effective date: December 31, 2026**
+**Effective date: January 1, 2027**
 
 This Privacy Policy applies to the macOS app Perchslate (“the App”), provided by individual developer Jincheng Chen (“we”, “us”).
 
@@ -20,12 +20,12 @@ This Privacy Policy applies to the macOS app Perchslate (“the App”), provide
 
 ## 1. Data stored on your device
 
-The following data is created or imported by you and stays on your Mac unless you explicitly export, back up, or sync it:
+The following data is created or imported by you and stays on your Mac unless you explicitly export it or upload a backup:
 
 - whiteboards, pages, cards, notes, PDF/EPUB annotations, and review records;
 - screenshots, screen recordings, audio, images, videos, and imported documents;
 - app settings, AI conversation history, AI indexes, search caches, and local backups;
-- WebDAV/sync server addresses and account credentials that you configure;
+- WebDAV backup server addresses and account credentials that you configure;
 - API keys for AI providers that you configure (stored in the macOS Keychain or the service's local secure storage).
 - local diagnostic logs (stored only on this Mac, automatically redacted to exclude API keys, WebDAV passwords/usernames,
   and authorization tokens; never uploaded automatically).
@@ -42,9 +42,9 @@ If you configure an API key and use AI features, your question, the documents/ca
 
 If you enable AI web search, the search request is handled by your selected AI provider.
 
-### 2.2 WebDAV backup/sync
+### 2.2 WebDAV backup
 
-If you configure WebDAV backup/sync, the App sends the relevant files/data to **the server you specified**. That server may be operated by you or a third party, and its privacy practices apply. We do not operate those servers and do not receive the data.
+If you configure WebDAV backup, the App sends the relevant files/data to **the server you specified**. That server may be operated by you or a third party, and its privacy practices apply. We do not operate those servers and do not receive the data.
 
 ### 2.3 Web cards and external links
 
@@ -54,11 +54,11 @@ If you open a page in a web card or follow an external link, the request goes di
 
 The App requests or uses the following permissions only when you actively use the corresponding feature:
 
-- **Screen & System Audio Recording**: screenshots, screen recordings, scrolling captures, picture-in-picture, or system audio recording;
+- **Screen & System Audio Recording**: screenshots, screen recordings, picture-in-picture, or system audio recording;
 - **Camera**: picture-in-picture/camera recording when you start it;
 - **Microphone**: recording or narration when you start it;
 - **Speech Recognition**: transcribing recordings to text (handled on-device where supported);
-- **Accessibility**: scrolling and window navigation for scrolling captures;
+- **Accessibility**: showing pressed keys during recording when you enable Show Keystrokes;
 - **Files and Folders**: opening, saving, exporting, or backing up files you choose.
 
 The App uses these capabilities only after macOS grants the relevant permission. You can revoke them at any time in System Settings → Privacy & Security.

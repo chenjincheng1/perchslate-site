@@ -13,7 +13,7 @@ Email [3303398283@qq.com](mailto:3303398283@qq.com) and include:
 - Perchslate version and build number (App → About);
 - macOS version and Mac model;
 - a description, steps to reproduce, error message, or screenshot;
-- for AI / WebDAV / sync issues, name the service (do **not** send API keys, passwords, or private documents).
+- for AI or WebDAV backup issues, name the service (do **not** send API keys, passwords, or private documents).
 
 ## FAQ
 
@@ -31,13 +31,13 @@ Then open the main app again and grant access. Test builds such as AppStoreTest 
 
 Allow Perchslate in **System Settings → Privacy & Security → Microphone / Camera**, then quit and reopen the app.
 
-### Scrolling capture will not scroll
+### Show Keystrokes does not work
 
-Scrolling capture needs **Accessibility** permission: System Settings → Privacy & Security → Accessibility → enable Perchslate.
+Show Keystrokes needs **Accessibility** permission: System Settings → Privacy & Security → Accessibility → enable Perchslate.
 
 ### How do I back up my data?
 
-Perchslate stores data locally by default. Use the App's export/backup features, or configure a WebDAV/sync server you control. We do not operate cloud storage and do not receive your backups.
+Perchslate stores data locally by default. Use the App's export/backup features, or configure a WebDAV backup server you control. We do not operate cloud storage and do not receive your backups.
 
 ### How do I configure AI?
 
